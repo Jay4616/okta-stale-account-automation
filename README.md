@@ -1,0 +1,1 @@
+# okta-stale-account-automation
